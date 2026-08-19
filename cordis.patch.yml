@@ -1,0 +1,9 @@
+# dsh-model-browser bundle patch: collapsible + searchable model picker.
+# The client half (lib/client.js) shadows the built-in "conversation.input.model"
+# slot at priority -1 (lowest renders) and renders a brand-collapsible model
+# list with a search box. The host half is a no-op — everything runs in the
+# browser against the public `modelDirectories` service.
+
+- insert:
+    - id: model-browser
+      name: 'dsh-model-browser'
